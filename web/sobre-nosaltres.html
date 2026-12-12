@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- Projecte A1-PJ1 · Autor: Edgar Mula · Mula Informàtica (negoci fictici) -->
+<!-- lang="ca" indica l'idioma als cercadors i als lectors de pantalla -->
+<html lang="ca">
+<head>
+  <!-- ========== METADADES BÀSIQUES ========== -->
+  <meta charset="UTF-8"> <!-- Codificació: accents, ç i l·l es veuen bé -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Imprescindible per al disseny responsive -->
+  <title>Sobre nosaltres | Mula Informàtica</title> <!-- Títol de la pestanya i del resultat al cercador -->
+  <meta name="description" content="Coneix Mula Informàtica, un projecte d'Edgar Mula: com treballem, els nostres valors i el compromís amb el reciclatge."> <!-- Resum que pot mostrar el cercador -->
+  <meta name="author" content="Edgar Mula">
+  <meta name="robots" content="index, follow"> <!-- Permet indexar i seguir enllaços -->
+  <link rel="canonical" href="https://E-M-990.github.io/mula-informatica/sobre-nosaltres.html"> <!-- URL oficial: evita duplicats -->
+
+  <!-- ========== OPEN GRAPH: previsualització en compartir a xarxes ========== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:title" content="Sobre nosaltres | Mula Informàtica">
+  <meta property="og:description" content="Coneix Mula Informàtica, un projecte d'Edgar Mula: com treballem, els nostres valors i el compromís amb el reciclatge.">
+  <meta property="og:url" content="https://E-M-990.github.io/mula-informatica/sobre-nosaltres.html">
+  <meta property="og:image" content="https://E-M-990.github.io/mula-informatica/img/taller.png">
+
+  <!-- Icona de la pestanya i full d'estils extern -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estils.css">
+
+  <!-- ========== SEMÀNTICA: Schema.org en format JSON-LD ========== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "Sobre Mula Informàtica",
+    "inLanguage": "ca",
+    "about": {
+      "@type": "ComputerStore",
+      "@id": "https://E-M-990.github.io/mula-informatica/#negoci",
+      "name": "Mula Informàtica"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Edgar Mula"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- header: capçalera comuna a totes les pàgines -->
+  <header class="capcalera">
+    <p class="marca">Mula Informàtica</p>
+    <p class="lema">Reparació, muntatge i consells per al teu ordinador</p>
+  </header>
+
+  <!-- nav: menú principal de navegació (llista d'enllaços) -->
+  <nav id="menu" aria-label="Menú principal">
+    <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="serveis.html">Serveis</a></li>
+        <li><a href="sobre-nosaltres.html" class="actiu" aria-current="page">Sobre Nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+    </ul>
+  </nav>
+
+  <!-- div contenidor: agrupa contingut principal i lateral (només maquetació) -->
+  <div class="contenidor">
+
+    <!-- main: contingut principal i únic de la pàgina -->
+    <main class="contingut">
+      <section>
+        <h1>Sobre nosaltres</h1>
+        <p>Mula Informàtica és un negoci fictici creat per Edgar Mula com a projecte d'ASIX1. La idea: un taller de barri on t'expliquin les coses sense tecnicismes.</p>
+      </section>
+
+      <section class="bloc">
+        <h2>Com treballem</h2>
+        <!-- Llista ordenada: aquí l'ordre dels passos importa -->
+        <ol>
+          <li>Recepció de l'equip</li>
+          <li>Diagnòstic
+            <ul>
+              <li>Comprovació del maquinari</li>
+              <li>Revisió del sistema i dels programes</li>
+            </ul>
+          </li>
+          <li>Pressupost i la teva aprovació</li>
+          <li>Reparació i proves</li>
+          <li>Entrega amb explicació del que s'ha fet</li>
+        </ol>
+      </section>
+
+      <section class="bloc">
+        <h2>Els nostres valors</h2>
+        <!-- Contenidor de targetes maquetat amb CSS Grid -->
+        <div class="targetes">
+          <article class="targeta"><h3>Claredat</h3><p>Pressupost previ i explicacions entenedores.</p></article>
+          <article class="targeta"><h3>Privadesa</h3><p>Només accedim a les dades necessàries per reparar l'equip.</p></article>
+          <article class="targeta"><h3>Sostenibilitat</h3><p>Primer reparar i ampliar; si no es pot, reciclar.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <!-- aside: contingut complementari, relacionat però secundari -->
+    <aside class="lateral">
+      <h2>Reciclatge</h2>
+      <p>Els aparells electrònics no es llencen a les escombraries: porta'ls a una deixalleria o a la botiga.</p>
+      <ul>
+        <li><a href="https://residus.gencat.cat/" target="_blank" rel="noopener">Agència de Residus de Catalunya</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- footer: peu de pàgina amb avisos legals -->
+  <footer class="peu">
+    <p>&copy; 2026 Mula Informàtica · Edgar Mula. Projecte acadèmic fictici.</p>
+    <p>
+      <a href="privadesa.html">Política de Privadesa</a> |
+      <a href="termes.html">Termes i Condicions</a> |
+      <button type="button" class="boto-enllac" id="obrir-galetes">Configurar galetes</button>
+    </p>
+  </footer>
+
+  <!-- Avís de galetes: ocult (hidden) fins que JavaScript el mostra -->
+  <div id="avis-galetes" class="avis-galetes" role="dialog" aria-label="Avís de galetes" hidden>
+    <p>Fem servir emmagatzematge tècnic per recordar la teva elecció. Només si ho acceptes es carregarà el mapa extern d'OpenStreetMap. <a href="privadesa.html#galetes">Més informació</a></p>
+    <!-- Acceptar i rebutjar tenen la mateixa visibilitat -->
+    <div class="botons">
+      <button type="button" class="boto" id="acceptar-galetes">Acceptar</button>
+      <button type="button" class="boto" id="rebutjar-galetes">Rebutjar</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

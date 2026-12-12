@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- Projecte A1-PJ1 · Autor: Edgar Mula · Mula Informàtica (negoci fictici) -->
+<!-- lang="ca" indica l'idioma als cercadors i als lectors de pantalla -->
+<html lang="ca">
+<head>
+  <!-- ========== METADADES BÀSIQUES ========== -->
+  <meta charset="UTF-8"> <!-- Codificació: accents, ç i l·l es veuen bé -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Imprescindible per al disseny responsive -->
+  <title>Serveis i preus | Mula Informàtica</title> <!-- Títol de la pestanya i del resultat al cercador -->
+  <meta name="description" content="Serveis i preus orientatius: diagnòstic, manteniment, muntatge de PC a mida, ampliacions i recuperació de dades."> <!-- Resum que pot mostrar el cercador -->
+  <meta name="author" content="Edgar Mula">
+  <meta name="robots" content="index, follow"> <!-- Permet indexar i seguir enllaços -->
+  <link rel="canonical" href="https://E-M-990.github.io/mula-informatica/serveis.html"> <!-- URL oficial: evita duplicats -->
+
+  <!-- ========== OPEN GRAPH: previsualització en compartir a xarxes ========== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:title" content="Serveis i preus | Mula Informàtica">
+  <meta property="og:description" content="Serveis i preus orientatius: diagnòstic, manteniment, muntatge de PC a mida, ampliacions i recuperació de dades.">
+  <meta property="og:url" content="https://E-M-990.github.io/mula-informatica/serveis.html">
+  <meta property="og:image" content="https://E-M-990.github.io/mula-informatica/img/taller.png">
+
+  <!-- Icona de la pestanya i full d'estils extern -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estils.css">
+
+  <!-- ========== SEMÀNTICA: Schema.org en format JSON-LD ========== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OfferCatalog",
+    "name": "Serveis de Mula Informàtica",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "price": "20",
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Diagnòstic",
+          "description": "Revisió de l'equip i pressupost",
+          "provider": {
+            "@type": "ComputerStore",
+            "@id": "https://E-M-990.github.io/mula-informatica/#negoci",
+            "name": "Mula Informàtica"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "35",
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Manteniment",
+          "description": "Neteja interna i pasta tèrmica",
+          "provider": {
+            "@type": "ComputerStore",
+            "@id": "https://E-M-990.github.io/mula-informatica/#negoci",
+            "name": "Mula Informàtica"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "60",
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Muntatge de PC a mida",
+          "description": "Muntatge i proves (sense components)",
+          "provider": {
+            "@type": "ComputerStore",
+            "@id": "https://E-M-990.github.io/mula-informatica/#negoci",
+            "name": "Mula Informàtica"
+          }
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- header: capçalera comuna a totes les pàgines -->
+  <header class="capcalera">
+    <p class="marca">Mula Informàtica</p>
+    <p class="lema">Reparació, muntatge i consells per al teu ordinador</p>
+  </header>
+
+  <!-- nav: menú principal de navegació (llista d'enllaços) -->
+  <nav id="menu" aria-label="Menú principal">
+    <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="serveis.html" class="actiu" aria-current="page">Serveis</a></li>
+        <li><a href="sobre-nosaltres.html">Sobre Nosaltres</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+    </ul>
+  </nav>
+
+  <!-- div contenidor: agrupa contingut principal i lateral (només maquetació) -->
+  <div class="contenidor">
+
+    <!-- main: contingut principal i únic de la pàgina -->
+    <main class="contingut">
+      <section>
+        <h1>Els nostres serveis</h1>
+        <p>Treballem amb ordinadors de sobretaula i portàtils.</p>
+        <!-- Llista desordenada amb subllistes (llistes niades) -->
+        <ul>
+          <li>Maquinari (<em>hardware</em>)
+            <ul>
+              <li>Muntatge de PC a mida</li>
+              <li>Ampliació de memòria RAM i disc SSD</li>
+              <li>Neteja interna i canvi de pasta tèrmica</li>
+            </ul>
+          </li>
+          <li>Programari (<em>software</em>)
+            <ul>
+              <li>Instal·lació de Windows o Linux</li>
+              <li>Eliminació de programari maliciós</li>
+              <li>Còpies de seguretat i recuperació de dades</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="bloc">
+        <h2>Preus orientatius</h2>
+        <!-- div amb scroll horitzontal perquè la taula no trenqui el mòbil -->
+        <div class="taula-scroll">
+          <table>
+            <caption>Preus amb IVA inclòs (ficticis)</caption>
+            <thead>
+              <!-- scope indica si la cel·la encapçala una columna o una fila -->
+              <tr><th scope="col">Categoria</th><th scope="col">Servei</th><th scope="col">Temps orientatiu</th><th scope="col">Preu</th></tr>
+            </thead>
+            <tbody>
+              <!-- rowspan="3": la cel·la "Maquinari" ocupa 3 files -->
+              <tr><th scope="rowgroup" rowspan="3">Maquinari</th><td>Manteniment</td><td>24 h</td><td>35 €</td></tr>
+              <tr><td>Muntatge de PC a mida</td><td>48 h</td><td>60 €</td></tr>
+              <tr><td>Instal·lació de RAM o SSD</td><td>24 h</td><td>20 €</td></tr>
+              <tr><th scope="rowgroup" rowspan="2">Programari</th><td>Instal·lació del sistema operatiu</td><td>24 h</td><td>40 €</td></tr>
+              <tr><td>Eliminació de programari maliciós</td><td>48 h</td><td>45 €</td></tr>
+            </tbody>
+            <tfoot>
+              <!-- colspan="3": la cel·la ocupa 3 columnes -->
+              <tr><td colspan="3">Diagnòstic i pressupost (gratuït si acceptes la reparació)</td><td>20 €</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <section class="bloc">
+        <h2>Components d'un PC</h2>
+        <figure>
+          <img src="img/components.png" alt="Esquema amb els components principals: processador, memòria RAM, disc SSD i targeta gràfica" width="1200" height="600">
+          <figcaption>Els components que més influeixen en el rendiment (il·lustració pròpia).</figcaption>
+        </figure>
+        <!-- Llista de definicions: terme (dt) i explicació (dd) -->
+        <dl>
+          <dt>CPU</dt><dd>El processador: executa les instruccions dels programes.</dd>
+          <dt>RAM</dt><dd>Memòria temporal per als programes oberts; s'esborra en apagar.</dd>
+          <dt>SSD</dt><dd>Emmagatzematge permanent sense parts mòbils.</dd>
+          <dt>GPU</dt><dd>Processador gràfic: important per a jocs i edició de vídeo.</dd>
+        </dl>
+      </section>
+    </main>
+
+    <!-- aside: contingut complementari, relacionat però secundari -->
+    <aside class="lateral">
+      <h2>Informació addicional</h2>
+      <ul>
+        <li><a href="https://www.intel.com/" target="_blank" rel="noopener">Intel (processadors)</a></li>
+        <li><a href="https://www.amd.com/" target="_blank" rel="noopener">AMD (processadors i gràfiques)</a></li>
+        <li><a href="https://pcpartpicker.com/" target="_blank" rel="noopener">PCPartPicker: compatibilitat de peces</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- footer: peu de pàgina amb avisos legals -->
+  <footer class="peu">
+    <p>&copy; 2026 Mula Informàtica · Edgar Mula. Projecte acadèmic fictici.</p>
+    <p>
+      <a href="privadesa.html">Política de Privadesa</a> |
+      <a href="termes.html">Termes i Condicions</a> |
+      <button type="button" class="boto-enllac" id="obrir-galetes">Configurar galetes</button>
+    </p>
+  </footer>
+
+  <!-- Avís de galetes: ocult (hidden) fins que JavaScript el mostra -->
+  <div id="avis-galetes" class="avis-galetes" role="dialog" aria-label="Avís de galetes" hidden>
+    <p>Fem servir emmagatzematge tècnic per recordar la teva elecció. Només si ho acceptes es carregarà el mapa extern d'OpenStreetMap. <a href="privadesa.html#galetes">Més informació</a></p>
+    <!-- Acceptar i rebutjar tenen la mateixa visibilitat -->
+    <div class="botons">
+      <button type="button" class="boto" id="acceptar-galetes">Acceptar</button>
+      <button type="button" class="boto" id="rebutjar-galetes">Rebutjar</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
